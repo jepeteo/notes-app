@@ -1,4 +1,4 @@
-import React from 'react';
+import PropTypes from 'prop-types';
 import TaskItem from './TaskItem';
 import '../css/TaskList.css';
 
@@ -17,3 +17,16 @@ export default function TaskList({ taskList, onChange, onDelete, onSave }) {
         </div>
     );
 }
+
+TaskList.propTypes = {
+    taskList: PropTypes.arrayOf(
+        PropTypes.shape({
+            id: PropTypes.string.isRequired,
+            text: PropTypes.string.isRequired,
+            isCompleted: PropTypes.bool.isRequired
+        })
+    ).isRequired,
+    onChange: PropTypes.func.isRequired,
+    onDelete: PropTypes.func.isRequired,
+    onSave: PropTypes.func.isRequired
+};

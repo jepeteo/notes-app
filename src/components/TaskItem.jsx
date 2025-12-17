@@ -1,4 +1,5 @@
 import React from "react";
+import PropTypes from "prop-types";
 import "../css/TaskItem.css";
 
 export default function TaskItem({ task, onChange, onDelete, onSave }) {
@@ -69,3 +70,14 @@ export default function TaskItem({ task, onChange, onDelete, onSave }) {
         </div >
     );
 }
+
+TaskItem.propTypes = {
+    task: PropTypes.shape({
+        id: PropTypes.string.isRequired,
+        text: PropTypes.string.isRequired,
+        isCompleted: PropTypes.bool.isRequired
+    }).isRequired,
+    onChange: PropTypes.func.isRequired,
+    onDelete: PropTypes.func.isRequired,
+    onSave: PropTypes.func.isRequired
+};

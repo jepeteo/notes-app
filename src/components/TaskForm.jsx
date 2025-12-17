@@ -1,4 +1,5 @@
 import React from "react";
+import PropTypes from "prop-types";
 import "../css/TaskForm.css";
 
 
@@ -32,3 +33,7 @@ export default function Task({ addTask }) {
         </div>
     );
 }
+
+Task.propTypes = {
+    addTask: PropTypes.func.isRequired
+};

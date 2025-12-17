@@ -4,8 +4,6 @@ import Header from './components/Header'
 import TaskList from './components/TaskList'
 import TaskForm from './components/TaskForm'
 import Footer from './components/Footer'
-import icon_sun from '/src/assets/sun1.png'
-import icon_moon from '/src/assets/half-moon.png'
 import { nanoid } from 'nanoid'
 
 function App() {

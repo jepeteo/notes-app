@@ -1,4 +1,3 @@
-import React from "react";
 import "../css/Footer.css";
 import icon_react from "/src/assets/react.png";
 
